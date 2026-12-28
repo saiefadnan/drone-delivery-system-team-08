@@ -1,5 +1,5 @@
 Project: Delivery Drone
-Maximum Altitude: 30 m
+Maximum Altitude: 50 m
 Payload Capacity: 1 kg
 Flight Mode: Manual
 Return to Home: Disabled
